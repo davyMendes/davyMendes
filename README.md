@@ -21,10 +21,10 @@ Right now I'm learning more about the web side of .NET, and I'm slowly turning t
 
 ### What I work with
 
-**Day to day:** C#, .NET, WPF/XAML and SQL
+**Day to day:** C#, .NET, WPF/XAML and SQL (MySQL, SQL Server, SQLite)
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,mysql,sqlserver,sqlite,visualstudio" alt="C#, .NET, MySQL, SQL Server, SQLite, Visual Studio" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,mysql,sqlite,visualstudio" alt="C#, .NET, MySQL, SQLite, Visual Studio" />
 </p>
 
 **When the job calls for it:** web front-end and a bit of Java
