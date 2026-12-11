@@ -1,114 +1,56 @@
-<h1 align="center">Hi 👋, I'm Davy Mendes</h1>
-<h3 align="center">Frontend Developer | Backend Enthusiast | Problem Solver from Brazil 🇧🇷</h3>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=davymendes&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=davymendes&theme=algolia&row=1&margin-w=15&count_private=true" alt="GitHub Trophies" />
-  </a>
-</p>
+<h1 align="center">Hey, I'm Davy 👋</h1>
+<p align="center">C# / .NET developer from Brazil 🇧🇷 · desktop apps, integrations and the occasional fight with legacy code</p>
 
 ---
 
-### 🚀 About Me
+### A bit about me
 
-- 💻 **10+ years** of experience in tech, combining support, systems automation, and development
-- 🎨 Passionate about creating modern and intuitive user interfaces that make life easier
-- 🛠️ Currently working with **C#, .NET**, and building web applications with modern frameworks
-- 🔗 Experience integrating with APIs like **iFood, Accon, and AnotaAi**
-- 🔍 Always learning and optimizing code and processes
-- 🎯 Focused on creating scalable, maintainable, and performant frontend solutions
+I've been working in tech for over 10 years, but I didn't start out writing code. My path went through support and systems automation first, which means I spent a long time on the other side of the screen, watching real people struggle with real software. That stuck with me, and it still shapes how I build things today.
 
----
+These days I work mostly with **C# and .NET**, building desktop applications in **WPF** and connecting them to the outside world. A good chunk of my work is integrating with delivery and ordering platforms like **iFood, AnotaAi and Accon**, the kind of thing that has to keep working at dinner rush, not just in a demo.
 
-### 💼 What I Do
+What I care about:
 
-```plaintext
-🎨 Frontend Development      ████████████████  90%
-🖥️ Backend Development       ██████████░░░░░░  65%
-🔧 System Integration        ████████████░░░░  75%
-📱 Mobile Development        ████░░░░░░░░░░░░  25%
-```
+- Screens that people can use without a manual
+- Code that the next person (usually future me) can understand
+- Integrations that fail loudly and recover gracefully, instead of silently losing an order
+
+Right now I'm learning more about the web side of .NET, and I'm slowly turning this profile into something more than a pile of forks.
 
 ---
 
-### 🛠️ Tech Stack
+### What I work with
 
-#### Languages
+**Day to day:** C#, .NET, WPF/XAML and SQL
+
 <p align="left">
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,mysql,sqlserver,sqlite,visualstudio" alt="C#, .NET, MySQL, SQL Server, SQLite, Visual Studio" />
 </p>
 
-#### Frameworks & Libraries
+**When the job calls for it:** web front-end and a bit of Java
+
 <p align="left">
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
+  <img src="https://skillicons.dev/icons?i=js,react,html,css,bootstrap,java" alt="JavaScript, React, HTML, CSS, Bootstrap, Java" />
 </p>
 
-#### Databases
+**Always open on my machine:**
+
 <p align="left">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-</p>
-
-#### Tools & Platforms
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
+  <img src="https://skillicons.dev/icons?i=git,vscode,postman,figma" alt="Git, VS Code, Postman, Figma" />
 </p>
 
 ---
 
-### 🌟 Featured Projects
+### Activity
 
-> Add your best projects here when available
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=davymendes&theme=dark&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+Most of my work lives in private repositories, so this profile only shows part of the picture.
 
 ---
 
-### 📈 GitHub Stats
+### Say hi
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=davymendes&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs?username=davymendes&show_icons=true&locale=en&layout=compact&theme=github_dark&langs_count=8" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=davymendes&theme=dark&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=davymendes&theme=react-dark&hide_border=true" alt="Contribution Graph"/>
-</p>
-
----
-
-### 🤝 Connect With Me
-
-<p align="center">
-  <a href="mailto:davymendesc@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://linkedin.com/in/davymendes" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/davymendes" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-</p>
+If you want to talk about .NET, desktop apps, integrations, or just swap stories about a production bug, feel free to reach out on [LinkedIn](https://linkedin.com/in/davymendes) or by [email](mailto:davymendesc@gmail.com).
